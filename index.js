@@ -4,7 +4,7 @@ const mongoose = require('mongoose');
 const cors = require('cors');
 const router = require('./routes/router');
 const path=require('path')
-mongoose.connect('mongodb://localhost:27017/socialMediaDB')
+mongoose.connect('mongodb+srv://soumyamahalik:kadali90@cluster0.a4jtujh.mongodb.net/socialMediaDB')
 .then(()=>{
     console.log("Connected to MongoDB");
 }).catch((err)=>{
